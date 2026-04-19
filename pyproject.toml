@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bounty-scout"
+version = "0.1.0"
+description = "Authorized bug bounty reconnaissance and non-destructive web security checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Mohamed Mamdouh" }
+]
+keywords = ["bug-bounty", "security", "recon", "scanner", "python"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+
+[project.scripts]
+bounty-scout = "bounty_scout.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bounty_scout*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

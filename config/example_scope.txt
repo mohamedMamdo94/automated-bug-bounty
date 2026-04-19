@@ -1,0 +1,4 @@
+# Replace these with the exact assets allowed by your bug bounty program.
+example.com
+*.example.com
+https://www.example.com
